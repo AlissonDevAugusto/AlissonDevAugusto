@@ -12,10 +12,10 @@ Tenho experiência com desenvolvimento Front-end e Back-end, criando aplicaçõe
 
 Acredito no poder da tecnologia e da IA para construir soluções inteligentes, otimizar processos e transformar ideias em realidade.
 
-- 💻 Desenvolvedor Full Stack
-- 🤖 Interessado em Engenharia de IA
-- 📚 Sempre aprendendo e evoluindo
-- 🎯 Foco em desenvolvimento e soluções escaláveis
+ 💻 Desenvolvedor Full Stack
+ 🤖 Interessado em Engenharia de IA
+ 📚 Sempre aprendendo e evoluindo
+ 🎯 Foco em desenvolvimento e soluções escaláveis
 
 ---
 
@@ -31,15 +31,21 @@ Acredito no poder da tecnologia e da IA para construir soluções inteligentes, 
 
 
 
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" height="180" src="https://github-readme-stats.vercel.app/api?username=AlissonDevAugusto&show_icons=true&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/AlissonDevAugusto">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AlissonDevAugusto&theme=tokyonight&show_icons=true&hide_border=true" />
+</a>
 
-<img width="49%" height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlissonDevAugusto&layout=compact&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/AlissonDevAugusto">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlissonDevAugusto&theme=tokyonight&layout=compact&hide_border=true" />
+</a>
 
 </div>
+
 
 ---
 
