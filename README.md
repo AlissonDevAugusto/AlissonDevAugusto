@@ -4,16 +4,6 @@
 <!-- BANNER PRINCIPAL -->
 <img src="./banner.jfif" width="100%" />
 
-# 👨‍💻 Alisson Augusto
-
-### Full Stack Developer | AI Engineer
-
-*Transformando ideias em soluções através da tecnologia e inteligência artificial.*
-
-</div>
-
----
-
 ## 🚀 Sobre mim
 
 Sou Desenvolvedor Full Stack, apaixonado por tecnologia, desenvolvimento de software e inteligência artificial.
