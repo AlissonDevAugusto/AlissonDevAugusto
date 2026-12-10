@@ -32,19 +32,17 @@ Acredito no poder da tecnologia e da IA para construir soluções inteligentes, 
 
 
 
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<a href="https://github.com/AlissonDevAugusto">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AlissonDevAugusto&theme=tokyonight&show_icons=true&hide_border=true" />
-</a>
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=AlissonDevAugusto&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<a href="https://github.com/AlissonDevAugusto">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlissonDevAugusto&theme=tokyonight&layout=compact&hide_border=true" />
-</a>
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AlissonDevAugusto&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
 </div>
+
 
 
 ---
