@@ -12,7 +12,7 @@ Tenho experiência com desenvolvimento Front-end e Back-end, criando aplicaçõe
 
 Acredito no poder da tecnologia e da IA para construir soluções inteligentes, otimizar processos e transformar ideias em realidade.
 
-- 💻 Desenvolvedor Full Stack -                                                                                                                                                                                              -
+- 💻 Desenvolvedor Full Stack                                                                                                                                                                                               
 - 🤖 Interessado em Engenharia de IA
 - 📚 Sempre aprendendo e evoluindo
 - 🎯 Foco em desenvolvimento e soluções escaláveis
